@@ -1,10 +1,11 @@
 [build-system] 
-requires = ["setuptools>=61"]
+requires = ["setuptools>=64", "setuptools-scm>=8"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "pi" 
-version = "0.1.0" 
+# Version is taken from the latest git tag (e.g. v1.0.0) by setuptools-scm.
+dynamic = ["version"]
 dependencies = [
   "pipython",
   "hardware_device_base@git+https://github.com/COO-Utilities/hardware_device_base@v1.0.2"
@@ -44,3 +45,6 @@ packages = ["pi"]
 
 [tool.setuptools.package-dir]
 pi = "."
+
+[tool.setuptools_scm]
+# Empty section enables setuptools-scm; the version comes from git tags.
