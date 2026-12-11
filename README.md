@@ -1,5 +1,7 @@
 # pi_controller
 
+[![TeamCity](https://img.shields.io/github/checks-status/COO-Utilities/pi/main?label=TeamCity)](http://plum.caltech.edu:8112/buildConfiguration/CooUtilities_pi) [![version](https://img.shields.io/github/v/tag/COO-Utilities/pi?sort=semver&label=version)](https://github.com/COO-Utilities/pi/tags) ![python](https://img.shields.io/badge/python-%E2%89%A53.10-blue) <!-- teamcity-status -->
+
 Low-level Python library to control PI 863 and PI 663 motion controllers using the [pipython](https://pypi.org/project/pipython/) library.
 
 ## Features
